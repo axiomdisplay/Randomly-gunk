@@ -1,1 +1,1 @@
-
+A shooting game, which the weapons and the maps are completely random with random characters random guns including random abilities, with a Health bar that if you get shot, your health is 50 and when you get shot two times you diep
